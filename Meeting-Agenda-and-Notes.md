@@ -6,12 +6,14 @@ passcode: flagon
 
 # Next Meeting Agenda:
 
-## 2/14
-* Introduction to wiki.
-* Please vote https://lists.apache.org/thread/95lvhm832o4pzoy1xxbpgtd8rfjoxg76.
-* Need for issues that are good for new contributors.
+## 2/21
 
 # Past Meeting Notes:
+
+## 2/14
+* Voting thread: https://lists.apache.org/thread/95lvhm832o4pzoy1xxbpgtd8rfjoxg76.
+* We need issues that are good for new contributors, but this won't be a focus until post-monorepo.
+* We should move the project to support OTLP after a userale 3.0. This needs further discussion and ultimately a roadmap page.
 
 ## 2/7
 * Thanks to Josh for setting Ryan up as a committer.
