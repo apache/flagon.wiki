@@ -7,7 +7,9 @@ passcode: flagon
 # Next Meeting Agenda:
 
 ## 2/14
-* 
+* Introduction to wiki.
+* Please vote https://lists.apache.org/thread/95lvhm832o4pzoy1xxbpgtd8rfjoxg76.
+* Need for issues that are good for new contributors.
 
 # Past Meeting Notes:
 
