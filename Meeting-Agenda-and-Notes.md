@@ -7,6 +7,8 @@ passcode: flagon
 # Next Meeting Agenda:
 
 ## 2/21
+* Monorepo status update
+* What is the purpose of the logos dir?
 
 # Past Meeting Notes:
 
