@@ -6,11 +6,16 @@ passcode: flagon
 
 # Next Meeting Agenda:
 
-## 2/21
-* Monorepo status update
-* What is the purpose of the logos dir?
+## 2/28
 
 # Past Meeting Notes:
+
+## 2/21
+* Highest priority is fixing GitHub actions. Testing actions for both user ale and distill as a first priority. Then shared actions for checking license, bumping versions, and other release related tasks. Also need to setup action to handle website deployment (https://github.com/apache/mahout/blob/main/.github/workflows/website.yml)
+* As the release actions are fixed, update the release wiki page. Similarly update site readme as website update process changes.
+* Would be nice to have docs automatically generated from source and updated on the website.
+* Need to fix doap file. It doesn't look like it was ever working https://projects.apache.org/project.html?flagon
+* Logos dir is seemingly unneeded.
 
 ## 2/14
 * Voting thread: https://lists.apache.org/thread/95lvhm832o4pzoy1xxbpgtd8rfjoxg76.
