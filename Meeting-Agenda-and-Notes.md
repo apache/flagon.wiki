@@ -7,6 +7,9 @@ passcode: flagon
 # Next Meeting Agenda:
 
 ## 2/28
+* Distill and Userale now live in this repo, and have working ci test actions. Although, the Userale test is failing, and was failing before the migration.
+* We need to discuss go as a dev dependency in Userale.
+* We need to move relevant issues from archived repos to this one, and ideally organize issues with GitHub projects and milestones
 
 # Past Meeting Notes:
 
