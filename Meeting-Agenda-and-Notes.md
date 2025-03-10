@@ -6,12 +6,19 @@ passcode: flagon
 
 # Next Meeting Agenda:
 
+## 3/14
+
+
+# Past Meeting Notes:
+
+## 3/7
+* Userale test action is fixed.
+* Relevant issues from distill are moved, but not userale. Still a need for better organization of issues.
+
 ## 2/28
 * Distill and Userale now live in this repo, and have working ci test actions. Although, the Userale test is failing, and was failing before the migration.
 * We need to discuss go as a dev dependency in Userale.
 * We need to move relevant issues from archived repos to this one, and ideally organize issues with GitHub projects and milestones
-
-# Past Meeting Notes:
 
 ## 2/21
 * Highest priority is fixing GitHub actions. Testing actions for both user ale and distill as a first priority. Then shared actions for checking license, bumping versions, and other release related tasks. Also need to setup action to handle website deployment (https://github.com/apache/mahout/blob/main/.github/workflows/website.yml)
