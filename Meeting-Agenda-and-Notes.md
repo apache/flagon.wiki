@@ -7,6 +7,7 @@ passcode: flagon
 # Next Meeting Agenda:
 
 ## 3/28
+* The site build process has been streamlined. A major improvement to the site would be to host reference docs for all versions of published packages. What is the best way to achieve this?
 
 
 # Past Meeting Notes:
