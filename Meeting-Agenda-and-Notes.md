@@ -6,11 +6,14 @@ passcode: flagon
 
 # Next Meeting Agenda:
 
-## 3/28
-* The site build process has been streamlined. A major improvement to the site would be to host reference docs for all versions of published packages. What is the best way to achieve this?
-
+## 4/4
 
 # Past Meeting Notes:
+
+## 3/28
+* The site build process has been streamlined. A major improvement to the site would be to host reference docs for all versions of published packages. What is the best way to achieve this?
+* Site build action needs fixed. Try using checkout action instead of git checkout.
+* Closed and reassigned some issues
 
 ## 3/7
 * Userale test action is fixed.
