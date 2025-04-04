@@ -6,12 +6,14 @@ passcode: flagon
 
 # Next Meeting Agenda:
 
-## 4/4
-* Apache quarterly report.
-* https://flagon.apache.org/ is bricked and needs immediate attention.
-* Review newly created and potentially stale issues.
+** 4/11
 
 # Past Meeting Notes:
+
+## 4/4
+* Drafted Apache quarterly report.
+* https://flagon.apache.org/ is bricked and needs immediate attention.
+* Closed stale issues.
 
 ## 3/28
 * The site build process has been streamlined. A major improvement to the site would be to host reference docs for all versions of published packages. What is the best way to achieve this?
