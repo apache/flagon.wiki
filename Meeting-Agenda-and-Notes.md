@@ -7,6 +7,9 @@ passcode: flagon
 # Next Meeting Agenda:
 
 ## 4/4
+* Apache quarterly report.
+* https://flagon.apache.org/ is bricked and needs immediate attention.
+* Review newly created and potentially stale issues.
 
 # Past Meeting Notes:
 
