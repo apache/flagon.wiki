@@ -7,6 +7,8 @@ passcode: flagon
 # Next Meeting Agenda:
 
 ## 4/11
+*  Updating the extension to MV3 is a big lift. Should we deprecate the web extension to focus down the scope of the project?
+
 
 # Past Meeting Notes:
 
