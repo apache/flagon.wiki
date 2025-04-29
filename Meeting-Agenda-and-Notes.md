@@ -1,3 +1,5 @@
+_**🚨Suspended until 5/30/2025🚨**_
+
 Weekly meeting to discuss all things Flagon. Fridays 4-4:30pm EST
 
 https://zoom.us/j/96369154436?pwd=3YTLYlXplXV73LP990myOUPNDbjVtm.1
@@ -6,9 +8,7 @@ passcode: flagon
 
 # Next Meeting Agenda:
 
-## 4/11
-*  Updating the extension to MV3 is a big lift. Should we deprecate the web extension to focus down the scope of the project?
-
+5/30
 
 # Past Meeting Notes:
 
