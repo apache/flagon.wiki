@@ -1,4 +1,3 @@
-_**🚨Suspended until 5/30/2025🚨**_
 
 Weekly meeting to discuss all things Flagon. Fridays 4-4:30pm EST
 
@@ -8,7 +7,6 @@ passcode: flagon
 
 # Next Meeting Agenda:
 
-5/30
 
 # Past Meeting Notes:
 
